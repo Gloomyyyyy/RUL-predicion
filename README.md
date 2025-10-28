@@ -4,19 +4,19 @@
 [![PyTorch](https://img.shields.io/badge/pytorch-1.9%2B-orange)](https://pytorch.org)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A deep learning-based solution for predicting the Remaining Useful Life (RUL) of bearings using CNN-BiLSTM architecture. Trained on the PHM2012 dataset.
+A deep learning-based solution for predicting the Remaining Useful Life (RUL) of bearings using M²TEN architecture. Trained on the PHM2012 dataset.
 
 ## 🌟 Features
 
 - **Pre-trained Model**: Ready-to-use model trained on PHM2012 bearing dataset
-- **High Accuracy**: CNN-BiLSTM architecture for superior performance
+- **High Accuracy**: M²TEN architecture for superior performance
 - **Easy to Use**: Simple API for quick predictions
 - **Batch Processing**: Support for single and batch predictions
 - **Comprehensive Metrics**: Built-in evaluation metrics (Score, MAE, RMSE)
 
 ## 📊 Model Architecture
 
-The model uses a hybrid CNN-BiLSTM architecture:
+The model uses a hybrid M²TEN architecture:
 - **CNN layers**: Extract spatial features from vibration signals
 - **BiLSTM layers**: Capture temporal dependencies in sequences
 - **Fully connected layers**: Generate RUL predictions
@@ -85,7 +85,7 @@ bearing_rul_model/
 │   └── utils.py             # Utility functions
 │
 ├── pretrained/              # Pre-trained weights
-│   └── cnn_bilstm_phm2012.pth
+│   └── M²TEN_phm2012.pth
 │
 ├── examples/                # Usage examples
 │   ├── demo_prediction.py   # Simple examples
@@ -179,35 +179,8 @@ Contributions are welcome! Please feel free to submit pull requests for:
 - New utility functions
 - Example scripts
 
-## 📝 Citation
-
-If you use this model in your research, please cite:
-
-```bibtex
-@software{bearing_rul_predictor,
-  title = {Bearing RUL Predictor: CNN-BiLSTM Model},
-  author = {Your Name},
-  year = {2024},
-  url = {https://github.com/yourusername/bearing-rul-predictor}
-}
-```
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- PHM2012 dataset providers
-- PyTorch team for the excellent framework
-- Research community for CNN-BiLSTM architecture insights
-
-## 📧 Contact
-
-For questions or support:
-- Email: your.email@example.com
-- Issues: [GitHub Issues](https://github.com/yourusername/bearing-rul-predictor/issues)
-
 ---
-
 **Note**: The core model implementation is protected as compiled binary. For access to source code or custom implementations, please contact the authors.
