@@ -1,0 +1,11 @@
+# Core dependencies
+torch>=1.9.0
+numpy>=1.19.0
+pandas>=1.2.0
+scikit-learn>=0.24.0
+
+# Visualization
+matplotlib>=3.3.0
+
+# Optional - for development and compilation
+# cython>=0.29.0  # Uncomment for compiling from source

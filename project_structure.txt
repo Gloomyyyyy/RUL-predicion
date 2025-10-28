@@ -1,0 +1,22 @@
+bearing_rul_model/
+│
+├── bearing_rul/                  # 主包目录
+│   ├── __init__.py               # 包初始化文件
+│   ├── model.py                  # 封装的模型类（编译后的.pyd文件）
+│   ├── predictor.py              # 预测器接口
+│   └── utils.py                  # 工具函数
+│
+├── pretrained/                   # 预训练模型
+│   └── cnn_bilstm_phm2012.pth   # 训练好的模型权重
+│
+├── examples/                     # 使用示例
+│   ├── demo_prediction.py        # 预测示例
+│   └── sample_data/              # 示例数据
+│
+├── tests/                        # 测试代码
+│   └── test_model.py            # 模型测试
+│
+├── setup.py                      # 安装配置
+├── requirements.txt              # 依赖包
+├── README.md                     # 项目说明
+└── LICENSE                       # 许可证

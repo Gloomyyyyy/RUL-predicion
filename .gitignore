@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific
+*.pth  # Don't upload model weights by default
+*.backup
+*.c
+*.pyx
+output/
+sample_data/
+PHM2012Data/
+test_results/
+logs/
+
+# Keep pre-trained model
+!pretrained/cnn_bilstm_phm2012.pth
+
+# Compiled Cython files
+bearing_rul/core_model.py  # Hide source
+bearing_rul/model.c
+bearing_rul/model.cpp
+
+# Distribution
+dist_package/
+*.tar.gz
+*.zip
+
+# Documentation
+docs/_build/
+*.rst~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
